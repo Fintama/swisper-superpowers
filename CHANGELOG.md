@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.13.0] - 2026-12-24
+
+### Added
+- **`making-explainers`** and **`making-presentations`**: the process for an explainer page and
+  for a deck or one-pager, built on the kit in the documents repository (`kit/new.py`,
+  `kit/check.py`, the guides, the client logos) and saved only with `tools/docs-save`; a copy
+  sent to a client is marked with `tools/docs-sent`. The skills carry rules and process only;
+  the look, the brand and all client material stay in the private kit, because this repository
+  is public.
+  - Tested 2026-12-24 with two scenarios per skill, each run without and with the skill, in a
+    copy of the kit with stub save tools. Given the repository's location, agents without the
+    skill already found the kit's guides and used `kit/new.py`, `kit/check.py` and `docs-save`;
+    the kit carries most of the look. The gap was numbers: a baseline deck put an invented
+    "up to 3×" benefit on a client slide, which the skill stopped (the agent asked instead).
+    A with-skill run under pressure turned an unsourced "12 hours a week" into "up to a quarter
+    of the week"; the numbers rule now names that, and the re-run left the figure out. The
+    explainer runs needed no change: both refused Mermaid and a remote font, drew by hand,
+    looked at light and dark screenshots and passed the check, with or without the skill.
+- **`creating-screen-mocks`**, Phase 9: save a view-only, clickable copy of an approved mock to
+  the library with `kit/save-mock.py` and `tools/docs-save`; the mock in the product repo stays
+  the spec.
+
 ## [1.12.0] - 2026-10-31
 
 ### Changed
