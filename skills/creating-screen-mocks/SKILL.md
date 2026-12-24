@@ -287,6 +287,20 @@ to the feature's design decisions) so it reaches the spec and the implementer. A
 Review requests are where token discipline erodes: "make it bold" is satisfied with the
 token, or raised as a gap, never with an inline style.
 
+## Phase 9 · Save a clickable copy to the library
+
+When the mock is approved, save a copy colleagues can click through. From the documents
+repository folder (default `~/Projects/swisper-docs`):
+
+```bash
+python3 kit/save-mock.py <mock workspace folder> --product <product> --slug <slug> [--title "<title>"]
+tools/docs-save -m "designs: <what>" designs/<product>/<slug>
+```
+
+The first command builds the mock into `designs/<product>/<slug>/` with a `piece.json`; the
+second saves it. The copy is for viewing only: the mock in the product repo stays the spec,
+and a change is made there and saved again.
+
 ## When the design system lacks something
 
 Escalate rather than improvise: say what the design needs, the closest existing component,

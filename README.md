@@ -33,6 +33,7 @@ Full details, verification and migration notes: **[INSTALL.md](INSTALL.md)**.
 | `requesting-code-review` · `receiving-code-review` | Review prompts that produce findings rather than compliments. |
 | `verification-before-completion` · `finishing-a-development-branch` | Prove it works before saying it does. |
 | `update-documentation` | Before a PR, decide per architecture page whether the change needs an update, a re-verify, a new page or nothing — and prove it. |
+| `making-explainers` · `making-presentations` | An explainer page or a deck in the house style, started, checked and saved with the kit in the company's documents repository. |
 
 **Running a delivery programme**
 
